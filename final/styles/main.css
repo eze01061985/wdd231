@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #172b4d; background: #f7f5ef; }
+a { color: #172b4d; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 3px; }
+button, input, select, textarea { font: inherit; }
+button, .button { display: inline-block; min-height: 44px; padding: .65rem 1rem; border: 1px solid #172b4d; border-radius: 4px; background: #f2c14e; color: #172b4d; font-weight: bold; cursor: pointer; text-decoration: none; text-align: center; }
+button:hover, .button:hover { background: #f7f5ef; }
+:focus-visible { outline: 3px solid #172b4d; outline-offset: 4px; }
+header :focus-visible, footer :focus-visible { outline-color: #f2c14e; }
+header, footer { background: #172b4d; color: white; padding: 1.25rem; }
+header { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center; border-bottom: 5px solid #f2c14e; }
+.brand { display: flex; align-items: center; gap: .65rem; color: white; text-decoration: none; font-size: 1.15rem; font-weight: bold; line-height: 1.3; }
+.brand img { flex-shrink: 0; }
+#menu-button { padding: .3rem .8rem; font-size: 1.4rem; }
+nav { display: none; grid-column: 1 / -1; }
+nav.open { display: flex; flex-direction: column; }
+nav a { padding: .7rem; color: white; text-decoration: none; }
+nav a[aria-current='page'], nav a:hover { background: #f2c14e; color: #172b4d; }
+main { max-width: 1100px; margin: auto; padding: 1.25rem; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; }
+h2, h3 { line-height: 1.3; }
+section { margin-bottom: 2.5rem; }
+.hero { display: grid; gap: 2rem; align-items: center; padding: 1rem 0; }
+.hero img { width: 100%; height: auto; }
+.eyebrow { font-weight: bold; }
+.two-columns, .game-grid { display: grid; gap: 1.5rem; }
+.panel, .game-card { background: white; padding: 1.25rem; border: 1px solid #172b4d; border-radius: 6px; }
+.panel h2, .panel h3 { margin-top: 0; }
+.game-card { display: flex; flex-direction: column; }
+.game-card img { width: 100%; height: auto; border-radius: 3px; }
+.game-card h2, .game-card h3 { margin-bottom: .5rem; font-size: 1.25rem; }
+.game-card p { margin: .3rem 0; }
+.card-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: auto; padding-top: 1rem; }
+.card-actions button { flex: 1; }
+button[aria-pressed='true'] { background: #172b4d; color: white; }
+.starting-note { padding: 1.5rem; border-left: 5px solid #f2c14e; background: white; }
+.filters { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: end; background: white; padding: 1rem; border: 1px solid #172b4d; }
+label { display: block; }
+input:not([type='radio']):not([type='checkbox']), select, textarea { display: block; width: 100%; min-height: 44px; padding: .65rem; margin-top: .35rem; border: 1px solid #172b4d; border-radius: 3px; color: #172b4d; background: white; }
+.checkbox { display: flex; align-items: center; gap: .7rem; min-height: 44px; }
+.checkbox input { width: 20px; height: 20px; flex-shrink: 0; }
+form { max-width: 600px; padding: 1.25rem; border: 1px solid #172b4d; border-radius: 6px; background: white; }
+form > label, fieldset { margin-bottom: 1.25rem; }
+fieldset { min-width: 0; padding: 1rem; border: 1px solid #172b4d; }
+legend { padding: 0 .3rem; }
+textarea { resize: vertical; }
+form button { width: 100%; }
+li { margin-bottom: .65rem; }
+dialog { width: 90%; max-width: 580px; max-height: 85vh; overflow: auto; padding: 1.5rem; border: 2px solid #172b4d; border-radius: 6px; color: #172b4d; background: white; }
+dialog::backdrop { background: rgb(0 0 0 / 65%); }
+dialog button { display: block; margin-top: 1.5rem; }
+#plan-summary { overflow-wrap: anywhere; }
+footer { text-align: center; }
+footer a { color: white; }
+.skip-link { position: absolute; top: -100px; left: 1rem; z-index: 2; padding: .75rem; background: #f2c14e; }
+.skip-link:focus { top: 1rem; }
+@media (min-width: 700px) {
+  .hero, .two-columns, .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  main { padding: 2rem; }
+}
+@media (min-width: 950px) {
+  header { padding: 1.25rem 2rem; }
+  #menu-button { display: none; }
+  nav, nav.open { display: flex; flex-direction: row; grid-column: 2; }
+}

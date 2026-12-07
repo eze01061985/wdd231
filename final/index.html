@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find your next strategy game. Learn game styles, explore a collection of 15 games, and build a list of favorites at your own pace.">
+  <meta name="author" content="Jose Ezequiel Flores Menendez">
+  <meta property="og:title" content="Discover Strategy Games | Strategy Game Explorer">
+  <meta property="og:description" content="Find your next strategy game. Learn game styles, explore a collection of 15 games, and build a list of favorites at your own pace.">
+  <meta property="og:image" content="https://eze01061985.github.io/wdd231/final/images/social-preview.png">
+  <meta property="og:url" content="https://eze01061985.github.io/wdd231/final/index.html">
+  <meta property="og:type" content="website">
+  <title>Discover Strategy Games | Strategy Game Explorer</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/main.js" type="module"></script>
+  <script src="scripts/games.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <a class="brand" href="index.html"><img src="images/favicon.svg" width="40" height="40" alt="">Strategy Game Explorer</a>
+    <button id="menu-button" type="button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false">☰</button>
+    <nav id="navigation" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="games.html">Explore Games</a><a href="getting-started.html">Getting Started</a></nav>
+  </header>
+  <main id="main">
+<section class="hero">
+  <div><p class="eyebrow">Plan. Explore. Play.</p><h1>Discover Strategy Games</h1>
+  <p>Build an empire, protect an island, or guide a small squad. Find a strategy game that matches the way you like to think and play.</p>
+  <a class="button" href="games.html">Explore Games</a></div>
+  <img src="images/strategy-board.svg" alt="A simple strategy board with mountains, a castle, and a route between tiles" width="600" height="400">
+</section>
+<section><h2>Choose Your Game Style</h2><div class="two-columns">
+<article class="panel"><h3>Turn-Based</h3><p>Players take turns making decisions. You can study the map and compare options before acting. Try this style if you enjoy planning without a constant clock.</p><a href="games.html?style=Turn-based">Explore turn-based games</a></article>
+<article class="panel"><h3>Real-Time</h3><p>The game continues while you make decisions. You balance attention, resources, and timing. Some games, such as FTL, let you pause to plan your next move.</p><a href="games.html?style=Real-time">Explore real-time games</a></article>
+</div></section>
+<section><h2>Featured Games</h2><p>Two different starting points: a compact tactical challenge and a medieval strategy game.</p>
+<p id="game-status" role="status">Loading featured games…</p><div id="game-list" class="game-grid" data-featured="true"></div></section>
+<section class="starting-note"><h2>Your first game does not need to be your hardest game.</h2><p>Start with a tutorial, use a comfortable difficulty, and learn one system at a time.</p><a href="getting-started.html">Read the beginner guide</a></section>
+<dialog id="game-dialog" aria-labelledby="dialog-title">
+<h2 id="dialog-title">Game Details</h2><p id="dialog-description"></p><p id="dialog-tip"></p>
+<a id="dialog-source" href="https://store.steampowered.com/">Official store information</a>
+<button id="close-dialog" type="button">Close</button></dialog></main>
+  <footer>
+    <p>© <span id="year"></span> Jose Ezequiel Flores Menendez · Argentina</p>
+    <p><a href="attributions.html">Attributions</a> · <a href="siteplan.html">Site Plan</a></p>
+    <p>Strategy Game Explorer · WDD 231 student project</p>
+  </footer>
+</body>
+</html>

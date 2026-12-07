@@ -1,0 +1,167 @@
+[
+  {
+    "id": 289070,
+    "name": "Sid Meier’s Civilization® VI",
+    "style": "Turn-based",
+    "platforms": "Windows, macOS, Linux",
+    "mode": "Single-player",
+    "image": "images/game-289070.webp",
+    "description": "Build a civilization and plan its growth over many turns.",
+    "tip": "Try the tutorial and focus on one victory goal.",
+    "url": "https://store.steampowered.com/app/289070/"
+  },
+  {
+    "id": 8930,
+    "name": "Sid Meier's Civilization® V",
+    "style": "Turn-based",
+    "platforms": "Windows, macOS, Linux",
+    "mode": "Single-player",
+    "image": "images/game-8930.webp",
+    "description": "Guide a civilization through history on a hexagonal map.",
+    "tip": "Start on a small map so there is less territory to manage.",
+    "url": "https://store.steampowered.com/app/8930/"
+  },
+  {
+    "id": 813780,
+    "name": "Age of Empires II: Definitive Edition",
+    "style": "Real-time",
+    "platforms": "Windows, macOS",
+    "mode": "Single-player",
+    "image": "images/game-813780.webp",
+    "description": "Build a medieval economy and command armies in real time.",
+    "tip": "Practice gathering resources before attempting a large battle.",
+    "url": "https://store.steampowered.com/app/813780/"
+  },
+  {
+    "id": 1466860,
+    "name": "Age of Empires IV: Anniversary Edition",
+    "style": "Real-time",
+    "platforms": "Windows",
+    "mode": "Single-player",
+    "image": "images/game-1466860.webp",
+    "description": "Develop a settlement and lead a civilization through medieval battles.",
+    "tip": "Use the introductory lessons to learn villagers and production.",
+    "url": "https://store.steampowered.com/app/1466860/"
+  },
+  {
+    "id": 590380,
+    "name": "Into the Breach",
+    "style": "Turn-based",
+    "platforms": "Windows, macOS, Linux",
+    "mode": "Single-player",
+    "image": "images/game-590380.webp",
+    "description": "Defend cities with a small squad of mechs on compact battlefields.",
+    "tip": "Look at the enemy attack previews before moving.",
+    "url": "https://store.steampowered.com/app/590380/"
+  },
+  {
+    "id": 212680,
+    "name": "FTL: Faster Than Light",
+    "style": "Real-time",
+    "platforms": "Windows, macOS, Linux",
+    "mode": "Single-player",
+    "image": "images/game-212680.webp",
+    "description": "Manage a spaceship and its crew during a journey through dangerous sectors.",
+    "tip": "Pause often to give orders and assess damage.",
+    "url": "https://store.steampowered.com/app/212680/"
+  },
+  {
+    "id": 268500,
+    "name": "XCOM® 2",
+    "style": "Turn-based",
+    "platforms": "Windows, macOS, Linux",
+    "mode": "Single-player",
+    "image": "images/game-268500.webp",
+    "description": "Lead a resistance force through tactical missions against an alien occupation.",
+    "tip": "Use cover and consider what each soldier can do before acting.",
+    "url": "https://store.steampowered.com/app/268500/"
+  },
+  {
+    "id": 200510,
+    "name": "XCOM: Enemy Unknown",
+    "style": "Turn-based",
+    "platforms": "Windows, Linux",
+    "mode": "Single-player",
+    "image": "images/game-200510.webp",
+    "description": "Manage a defense organization and direct a squad in tactical battles.",
+    "tip": "Keep your squad near cover and research equipment upgrades.",
+    "url": "https://store.steampowered.com/app/200510/"
+  },
+  {
+    "id": 466560,
+    "name": "Northgard: Definitive Edition",
+    "style": "Real-time",
+    "platforms": "Windows, macOS, Linux",
+    "mode": "Single-player",
+    "image": "images/game-466560.webp",
+    "description": "Guide a Viking clan as it expands, collects resources, and survives winter.",
+    "tip": "Store food before expanding into more territory.",
+    "url": "https://store.steampowered.com/app/466560/"
+  },
+  {
+    "id": 688420,
+    "name": "Bad North: Jotunn Edition",
+    "style": "Real-time",
+    "platforms": "Windows, macOS",
+    "mode": "Single-player",
+    "image": "images/game-688420.webp",
+    "description": "Defend small islands by positioning squads against invading forces.",
+    "tip": "Watch landing directions and use narrow paths to your advantage.",
+    "url": "https://store.steampowered.com/app/688420/"
+  },
+  {
+    "id": 607050,
+    "name": "Wargroove",
+    "style": "Turn-based",
+    "platforms": "Windows",
+    "mode": "Single-player",
+    "image": "images/game-607050.webp",
+    "description": "Command armies and capture buildings in colorful tactical battles.",
+    "tip": "Use the campaign to learn how different units interact.",
+    "url": "https://store.steampowered.com/app/607050/"
+  },
+  {
+    "id": 599390,
+    "name": "Battle for Wesnoth",
+    "style": "Turn-based",
+    "platforms": "Windows, macOS, Linux",
+    "mode": "Single-player",
+    "image": "images/game-599390.webp",
+    "description": "Lead fantasy armies through hex-based scenarios and campaigns.",
+    "tip": "Compare terrain defenses before choosing an attack.",
+    "url": "https://store.steampowered.com/app/599390/"
+  },
+  {
+    "id": 874390,
+    "name": "The Battle of Polytopia",
+    "style": "Turn-based",
+    "platforms": "Windows, macOS, Linux",
+    "mode": "Single-player",
+    "image": "images/game-874390.webp",
+    "description": "Grow a small civilization, research technology, and explore a tile-based world.",
+    "tip": "Build a steady economy before buying more units.",
+    "url": "https://store.steampowered.com/app/874390/"
+  },
+  {
+    "id": 289130,
+    "name": "ENDLESS Legend™",
+    "style": "Turn-based",
+    "platforms": "Windows, macOS",
+    "mode": "Single-player",
+    "image": "images/game-289130.webp",
+    "description": "Lead a fantasy faction through exploration, city development, and conflict.",
+    "tip": "Read your faction traits before choosing a strategy.",
+    "url": "https://store.steampowered.com/app/289130/"
+  },
+  {
+    "id": 286000,
+    "name": "Tooth and Tail",
+    "style": "Real-time",
+    "platforms": "Windows, macOS, Linux",
+    "mode": "Single-player",
+    "image": "images/game-286000.webp",
+    "description": "Lead animal factions in compact battles with a streamlined resource system.",
+    "tip": "Learn a small set of units and avoid expanding too quickly.",
+    "url": "https://store.steampowered.com/app/286000/"
+  }
+]

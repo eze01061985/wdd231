@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn simple strategy-game habits and make a personal starting plan. Choose your experience level, game style, and learning goals.">
+  <meta name="author" content="Jose Ezequiel Flores Menendez">
+  <meta property="og:title" content="Getting Started | Strategy Game Explorer">
+  <meta property="og:description" content="Learn simple strategy-game habits and make a personal starting plan. Choose your experience level, game style, and learning goals.">
+  <meta property="og:image" content="https://eze01061985.github.io/wdd231/final/images/social-preview.png">
+  <meta property="og:url" content="https://eze01061985.github.io/wdd231/final/getting-started.html">
+  <meta property="og:type" content="website">
+  <title>Getting Started | Strategy Game Explorer</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/main.js" type="module"></script>
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <a class="brand" href="index.html"><img src="images/favicon.svg" width="40" height="40" alt="">Strategy Game Explorer</a>
+    <button id="menu-button" type="button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false">☰</button>
+    <nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="games.html">Explore Games</a><a href="getting-started.html" aria-current="page">Getting Started</a></nav>
+  </header>
+  <main id="main">
+<h1>Getting Started</h1><p>You do not need to understand every rule before you begin. Choose a small goal, play a short session, and notice what worked.</p>
+<div class="two-columns"><section class="panel"><h2>A Simple First Session</h2><ol>
+<li><strong>Play the tutorial.</strong> Learn movement, controls, and how to end a turn or pause.</li>
+<li><strong>Pick one goal.</strong> It could be protecting a unit, gathering enough food, or completing one mission.</li>
+<li><strong>Use a forgiving difficulty.</strong> Give yourself room to experiment.</li>
+<li><strong>Review one decision.</strong> Think about what you would change next time.</li></ol></section>
+<section class="panel"><h2>Three Useful Habits</h2><p><strong>Read before acting:</strong> tooltips often explain costs, terrain, and unit strengths.</p><p><strong>Keep resources in reserve:</strong> spending everything at once can leave you unable to respond.</p><p><strong>Expect mistakes:</strong> losing a match can help you understand a system. Try a different approach on the next attempt.</p></section></div>
+<section class="plan-section"><h2>Make Your Starting Plan</h2><p>This form creates a plan on the next page. It does not send an email or create an account. Fields marked * are required.</p>
+<form action="plan.html" method="get">
+<label>First name *<input type="text" name="name" autocomplete="given-name" maxlength="50" required></label>
+<label>Experience level *<select name="experience" required><option value="" disabled selected>Choose your experience</option><option>New to strategy games</option><option>Played a few games</option><option>Comfortable with the basics</option></select></label>
+<fieldset><legend>Preferred game style *</legend>
+<label class="checkbox"><input type="radio" name="style" value="Turn-based" required> Turn-based</label>
+<label class="checkbox"><input type="radio" name="style" value="Real-time"> Real-time</label>
+<label class="checkbox"><input type="radio" name="style" value="Either"> Either style</label></fieldset>
+<label>Time for one session *<select name="session" required><option value="" disabled selected>Choose a session length</option><option>Under 30 minutes</option><option>30 to 60 minutes</option><option>More than 60 minutes</option></select></label>
+<fieldset><legend>What would you like to practice? (Optional)</legend>
+<label class="checkbox"><input type="checkbox" name="goals" value="Resource management"> Resource management</label>
+<label class="checkbox"><input type="checkbox" name="goals" value="Tactical positioning"> Tactical positioning</label>
+<label class="checkbox"><input type="checkbox" name="goals" value="Exploration"> Exploration</label></fieldset>
+<label>My first goal (Optional)<textarea name="notes" rows="4" maxlength="500" placeholder="For example: finish one tutorial mission."></textarea></label>
+<button type="submit">Create My Plan</button>
+</form></section></main>
+  <footer>
+    <p>© <span id="year"></span> Jose Ezequiel Flores Menendez · Argentina</p>
+    <p><a href="attributions.html">Attributions</a> · <a href="siteplan.html">Site Plan</a></p>
+    <p>Strategy Game Explorer · WDD 231 student project</p>
+  </footer>
+</body>
+</html>
