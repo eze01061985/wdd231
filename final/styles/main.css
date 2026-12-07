@@ -54,12 +54,4 @@ footer { text-align: center; }
 footer a { color: white; }
 .skip-link { position: absolute; top: -100px; left: 1rem; z-index: 2; padding: .75rem; background: #f2c14e; }
 .skip-link:focus { top: 1rem; }
-@media (min-width: 700px) {
-  .hero, .two-columns, .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  main { padding: 2rem; }
-}
-@media (min-width: 950px) {
-  header { padding: 1.25rem 2rem; }
-  #menu-button { display: none; }
-  nav, nav.open { display: flex; flex-direction: row; grid-column: 2; }
-}
+h1, h2, h3 { font-family: "Roboto", Arial, sans-serif; }

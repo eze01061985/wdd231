@@ -12,7 +12,11 @@
   <meta property="og:type" content="website">
   <title>Explore Strategy Games | Strategy Game Explorer</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/larger.css">
   <script src="scripts/main.js" type="module"></script>
   <script src="scripts/games.js" type="module"></script>
 </head>
@@ -20,23 +24,23 @@
   <a class="skip-link" href="#main">Skip to main content</a>
   <header>
     <a class="brand" href="index.html"><img src="images/favicon.svg" width="40" height="40" alt="">Strategy Game Explorer</a>
-    <button id="menu-button" type="button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false">☰</button>
+    <button id="menu-button" type="button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false">â˜°</button>
     <nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="games.html" aria-current="page">Explore Games</a><a href="getting-started.html">Getting Started</a></nav>
   </header>
   <main id="main">
 <h1>Explore Games</h1><p>Compare game styles and save titles you want to revisit. These are starting points for exploration, not rankings. Check each store page for current requirements and availability.</p>
 <div class="filters"><label>Game style<select id="style-filter"><option value="all">All styles</option><option value="Turn-based">Turn-based</option><option value="Real-time">Real-time</option></select></label>
 <label class="checkbox"><input id="favorites-only" type="checkbox"> Show saved games only</label></div>
-<p id="storage-status" role="status"></p><p id="game-status" role="status">Loading games…</p>
+<p id="storage-status" role="status"></p><p id="game-status" role="status">Loading gamesâ€¦</p>
 <div id="game-list" class="game-grid"></div>
 <dialog id="game-dialog" aria-labelledby="dialog-title">
 <h2 id="dialog-title">Game Details</h2><p id="dialog-description"></p><p id="dialog-tip"></p>
 <a id="dialog-source" href="https://store.steampowered.com/">Official store information</a>
 <button id="close-dialog" type="button">Close</button></dialog></main>
   <footer>
-    <p>© <span id="year"></span> Jose Ezequiel Flores Menendez · Argentina</p>
-    <p><a href="attributions.html">Attributions</a> · <a href="siteplan.html">Site Plan</a></p>
-    <p>Strategy Game Explorer · WDD 231 student project</p>
+    <p>Â© <span id="year"></span> Jose Ezequiel Flores Menendez Â· Argentina</p>
+    <p><a href="attributions.html">Attributions</a> Â· <a href="siteplan.html">Site Plan</a></p>
+    <p>Strategy Game Explorer Â· WDD 231 student project</p>
   </footer>
 </body>
 </html>
