@@ -18,6 +18,10 @@ footer {
   background-color: #172b4d;
 }
 
+footer a {
+  color: inherit;
+}
+
 header {
   border-bottom: 6px solid #f2c14e;
 }
